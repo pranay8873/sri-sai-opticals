@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160">
+  <g fill="none" stroke="#111827" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- left lens -->
+    <rect x="20" y="40" width="150" height="90" rx="30" ry="30" fill="rgba(0,0,0,0.05)" />
+    <!-- right lens -->
+    <rect x="250" y="40" width="150" height="90" rx="30" ry="30" fill="rgba(0,0,0,0.05)" />
+    <!-- bridge -->
+    <path d="M170 85 Q210 70 250 85" />
+    <!-- left temple -->
+    <path d="M20 85 L0 80" />
+    <!-- right temple -->
+    <path d="M400 85 L420 80" />
+  </g>
+</svg>
